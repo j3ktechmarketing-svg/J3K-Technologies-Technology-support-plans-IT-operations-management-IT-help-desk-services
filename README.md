@@ -59,8 +59,3 @@ Why businesses partner with us:
 - Dedicated experts with proven industry experience  
 
 Partner with J3K Technologies to simplify IT management and keep your business running without disruption. From tailored technology support plans to complete IT operations management and responsive help desk services, we deliver solutions that enhance efficiency, reduce costs, and drive growth. Contact us today to get started with a customized IT support plan.
-
----
-
-This repository provides documentation, use cases, and resources to illustrate how J3K Technologies helps organizations achieve reliable IT performance, business continuity, and long-term digital success.
-
